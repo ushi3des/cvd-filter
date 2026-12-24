@@ -6,6 +6,11 @@ Cinnamon アプレット「Color-blind Filters」に**共通の補正コア**を
 
 バージョン 0.3.0
 
+> **ライセンスについて**: GitHub のサイドバーには「GPL-3.0」と表示されますが、これはルートの `LICENSE`(GPL-3.0 の全文)を読み取った表示で、
+> **パッケージ全体が GPL-3.0 という意味ではありません**。新しく書いたコードは **GPL-2.0-or-later**、元の GNOME 拡張を改変した
+> `gnome-shell/` だけが **GPL-3.0** です。内訳は、下の「[ライセンスと謝辞](#ライセンスと謝辞)」と `NOTICE.md` を読んでください。
+> 各ファイルの先頭にも `SPDX-License-Identifier` があります。
+
 ## 特長
 
 - **明度を変えない補正**: 見えなくなる差を、明度ゼロの色軸(青‑黄など)へ移します。色が暗く潰れにくく、階調が残ります。
@@ -206,3 +211,5 @@ X11. Install the original extension/applet first, then run `python3 install.py g
 The newly written parts of this package were made with AI (Anthropic's Claude): planning and final review (including testing on real hardware) by the author, design, verification (automated tests) and coding by the AI. See `NOTICE.md`.
 
 Distribution: this package is **not** registered on any official extension site (extensions.gnome.org, Cinnamon Spices, KDE Store, etc.). Get it from GitHub and install it manually with `install.py`. extensions.gnome.org does not accept AI-generated code, so it will not be submitted there; the other sites' policies on AI-generated code have not been checked.
+
+License: GitHub's sidebar shows "GPL-3.0" because the root `LICENSE` is the GPL-3.0 text; the package as a whole is not simply GPL-3.0. Newly written code is GPL-2.0-or-later; only `gnome-shell/` (a modified version of the original GNOME extension) is GPL-3.0. See `NOTICE.md` and the `SPDX-License-Identifier` headers.
