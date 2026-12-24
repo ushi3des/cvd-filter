@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# 配布用 zip は、リポジトリではなく GitHub の Releases に添付する
+*.zip
+
+# エディタ・OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+{
+  "uuid": "cvd-filter@local",
+  "name": "CVD Filter",
+  "description": "Color vision deficiency filter for the whole screen: a luminance-preserving correction (protan / deutan / tritan) or a simulation, with strength and saturation sliders.",
+  "version": "0.1.0",
+  "max-instances": 1,
+  "icon": "preferences-color"
+}

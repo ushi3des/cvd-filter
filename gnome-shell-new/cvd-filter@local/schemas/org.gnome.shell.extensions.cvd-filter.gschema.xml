@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.cvd-filter" path="/org/gnome/shell/extensions/cvd-filter/">
+
+    <key name="enabled" type="b">
+      <default>false</default>
+      <summary>Filter on</summary>
+      <description>Whether the filter is applied to the screen.</description>
+    </key>
+
+    <key name="kind" type="s">
+      <choices>
+        <choice value="protan"/>
+        <choice value="deutan"/>
+        <choice value="tritan"/>
+      </choices>
+      <default>'deutan'</default>
+      <summary>Type of color vision</summary>
+      <description>protan (red), deutan (green) or tritan (blue).</description>
+    </key>
+
+    <key name="mode" type="s">
+      <choices>
+        <choice value="correct"/>
+        <choice value="simulate"/>
+      </choices>
+      <default>'correct'</default>
+      <summary>Mode</summary>
+      <description>"correct" applies the correction. "simulate" is the preview: it shows how the chosen color vision sees the screen.</description>
+    </key>
+
+    <key name="strength" type="i">
+      <range min="0" max="100"/>
+      <default>60</default>
+      <summary>Strength of the correction (%)</summary>
+    </key>
+
+    <key name="saturation" type="i">
+      <range min="50" max="150"/>
+      <default>100</default>
+      <summary>Saturation of the correction (%)</summary>
+      <description>100 is the default saturation: the correction keeps the average chroma of the picture.</description>
+    </key>
+
+    <key name="severity" type="i">
+      <range min="0" max="100"/>
+      <default>100</default>
+      <summary>Severity of the preview (%)</summary>
+    </key>
+
+  </schema>
+</schemalist>

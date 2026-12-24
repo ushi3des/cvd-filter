@@ -1,0 +1,50 @@
+{
+  "cfg_enabled": {
+    "type": "switch",
+    "default": false,
+    "description": "Enable the filter"
+  },
+  "cfg_kind": {
+    "type": "combobox",
+    "default": "deutan",
+    "description": "Type of color vision",
+    "options": {
+      "Protanopia / Protanomaly (red)": "protan",
+      "Deuteranopia / Deuteranomaly (green)": "deutan",
+      "Tritanopia / Tritanomaly (blue)": "tritan"
+    }
+  },
+  "cfg_mode": {
+    "type": "combobox",
+    "default": "correct",
+    "description": "Mode",
+    "options": {
+      "Correction": "correct",
+      "Preview (simulation)": "simulate"
+    }
+  },
+  "cfg_strength": {
+    "type": "scale",
+    "default": 60,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "description": "Strength of the correction"
+  },
+  "cfg_saturation": {
+    "type": "scale",
+    "default": 100,
+    "min": 50,
+    "max": 150,
+    "step": 1,
+    "description": "Saturation of the correction (100 = default)"
+  },
+  "cfg_severity": {
+    "type": "scale",
+    "default": 100,
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "description": "Severity of the preview"
+  }
+}

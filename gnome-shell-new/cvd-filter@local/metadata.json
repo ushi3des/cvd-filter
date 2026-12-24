@@ -1,0 +1,8 @@
+{
+  "uuid": "cvd-filter@local",
+  "name": "CVD Filter",
+  "description": "Color vision deficiency filter for the whole screen: a luminance-preserving correction (protan / deutan / tritan) or a preview of how that color vision sees the screen, with strength and saturation sliders.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.cvd-filter",
+  "version-name": "0.1.0"
+}
